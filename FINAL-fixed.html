@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Attendee List — Al-Farhan Medical Foundation Blood Donation Camp 2026</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--color-red:#D71920;--color-red-dark:#A80F18;--color-white:#FFFFFF;--color-offwhite:#F7F7F5;--color-black:#171717;--color-grey:#777777;--color-text-muted:#525252;--color-border:#D9D9D4;--font-display:"Barlow Condensed","Oswald",Arial,sans-serif;--font-heading:"Montserrat",Arial,sans-serif;--font-body:"Inter","Roboto",Arial,sans-serif;--container-max:1220px;--radius-btn:2px}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;font-family:var(--font-body);font-size:15px;line-height:1.55;color:var(--color-black);background:var(--color-offwhite);overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a,button,input,select{font-family:inherit;touch-action:manipulation}
+:focus-visible{outline:2px solid var(--color-red);outline-offset:2px}
+.container{width:100%;max-width:var(--container-max);margin:0 auto;padding:0 24px}
+.header-top-rule{height:4px;background:var(--color-red)}
+.site-header{background:var(--color-white);border-bottom:1px solid var(--color-border)}
+.header-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.brand-logo{height:50px;width:auto;flex-shrink:0;object-fit:contain}
+.brand-logo[hidden]{display:none}
+.brand-name{font-family:var(--font-heading);font-size:.94rem;font-weight:800;line-height:1.15;letter-spacing:.04em;text-transform:uppercase}
+.brand-sub{display:block;font-size:.7rem;font-weight:700;letter-spacing:.08em;color:var(--color-red)}
+.header-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:42px;padding:9px 18px;border-radius:var(--radius-btn);border:2px solid transparent;font-family:var(--font-heading);font-size:.78rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background-color 140ms ease,color 140ms ease,border-color 140ms ease}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+.btn-primary{background:var(--color-red);color:var(--color-white);border-color:var(--color-red)}
+.btn-primary:hover:not(:disabled){background:var(--color-red-dark);border-color:var(--color-red-dark)}
+.btn-outline{background:var(--color-white);color:var(--color-black);border-color:var(--color-black)}
+.btn-outline:hover:not(:disabled){background:var(--color-black);color:var(--color-white)}
+.btn-subtle{background:var(--color-white);color:var(--color-black);border-color:var(--color-border)}
+.btn-subtle:hover:not(:disabled){border-color:var(--color-black)}
+main{flex:1 0 auto;padding:32px 0 52px}
+.page-intro{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;margin-bottom:24px}
+.page-eyebrow{margin:0 0 6px;font-family:var(--font-heading);font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--color-red)}
+.page-title{margin:0;font-family:var(--font-display);font-size:clamp(2rem,4vw,2.9rem);font-weight:700;line-height:1.02;letter-spacing:.02em;text-transform:uppercase}
+.page-meta{margin:6px 0 0;font-size:.92rem;color:var(--color-text-muted)}
+.sync-box{display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-size:.84rem;color:var(--color-text-muted)}
+.auto-refresh-label{display:inline-flex;align-items:center;gap:6px;cursor:pointer;user-select:none;font-weight:500;color:var(--color-black)}
+.auto-refresh-label input{width:16px;height:16px;accent-color:var(--color-red);cursor:pointer}
+.stats-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--color-black);border-left:1px solid var(--color-border);margin-bottom:24px;background:var(--color-white)}
+.stat-card{padding:20px 22px;border-right:1px solid var(--color-border);border-bottom:1px solid var(--color-border)}
+.stat-card-primary{background:var(--color-red);color:var(--color-white);border-right-color:var(--color-red-dark);border-bottom-color:var(--color-red-dark)}
+.stat-label{margin:0 0 8px;font-family:var(--font-heading);font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--color-text-muted)}
+.stat-card-primary .stat-label,.stat-card-primary .stat-sub{color:#FCE9EA}
+.stat-value{margin:0;font-family:var(--font-display);font-size:clamp(2.1rem,4vw,2.9rem);font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.stat-sub{margin:6px 0 0;font-size:.8rem;color:var(--color-text-muted)}
+.toolbar{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,.85fr) auto;gap:12px;padding:16px;background:var(--color-white);border:1px solid var(--color-border);border-bottom:0}
+.field-group{display:flex;flex-direction:column;gap:4px;min-width:0}
+.field-label{font-family:var(--font-heading);font-size:.68rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--color-text-muted)}
+.field-control{width:100%;min-height:40px;padding:8px 12px;border:1px solid var(--color-border);border-radius:var(--radius-btn);background:var(--color-white);color:var(--color-black);font-size:.92rem}
+.field-control:focus{outline:none;border-color:var(--color-black)}
+.toolbar-actions{display:flex;align-items:flex-end;gap:8px}
+.results-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:10px 16px;background:#EFEFEC;border:1px solid var(--color-border);border-bottom:0;font-size:.84rem;color:var(--color-text-muted)}
+.results-bar strong{color:var(--color-black)}
+.table-wrap{display:block;background:var(--color-white);border:1px solid var(--color-border);overflow-x:auto}
+.attendee-table{width:100%;border-collapse:collapse;text-align:left;font-size:.92rem}
+.attendee-table thead{background:var(--color-black);color:var(--color-white)}
+.attendee-table th{padding:12px 14px;font-family:var(--font-heading);font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;border-right:1px solid #2E2E2E}
+.attendee-table th:last-child,.attendee-table td:last-child{border-right:0}
+.attendee-table td{padding:12px 14px;border-bottom:1px solid var(--color-border);border-right:1px solid #EFEFEC;vertical-align:top;word-break:break-word}
+.attendee-table tbody tr:nth-child(even){background:#FAFAF8}
+.attendee-table tbody tr:hover{background:#F2F2EE}
+.attendee-table tr.table-message-row:hover{background:var(--color-white)}
+.table-message-cell{text-align:center!important;padding:48px 24px!important;background:var(--color-white)!important;color:var(--color-text-muted);border-bottom:0!important}
+.table-message-title{display:block;margin:0 0 8px;font-family:var(--font-display);font-size:1.55rem;font-weight:700;text-transform:uppercase;color:var(--color-black)}
+.table-message-text{margin:0 auto;max-width:560px;font-size:.94rem;color:var(--color-text-muted)}
+.col-index{width:52px;font-variant-numeric:tabular-nums;color:var(--color-text-muted);font-weight:600}
+.blood-badge{display:inline-block;min-width:40px;padding:2px 7px;background:#FCE9EA;border:1px solid #E5B4B7;color:var(--color-red-dark);font-family:var(--font-heading);font-size:.78rem;font-weight:800;text-align:center;white-space:nowrap}
+.phone-link{color:var(--color-black);text-decoration:underline;text-decoration-color:var(--color-border);text-underline-offset:2px;white-space:nowrap}
+.phone-link:hover{color:var(--color-red);text-decoration-color:var(--color-red)}
+.print-only-header{display:none}
+.site-footer{background:var(--color-black);color:#CFCFCB;padding:18px 0;font-size:.84rem}
+.footer-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px}
+.footer-inner p{margin:0}
+.footer-credit span{color:var(--color-white);font-weight:600}
+@media(max-width:960px){
+  .stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .toolbar{grid-template-columns:1fr 1fr}
+  .toolbar-search,.toolbar-actions{grid-column:1 / -1}
+  .toolbar-actions .btn{flex:1}
+}
+@media(max-width:680px){
+  .container{padding:0 14px}
+  .header-actions{width:100%}
+  .header-actions .btn{flex:1 1 auto;padding:9px 12px;font-size:.72rem}
+  .toolbar{grid-template-columns:1fr}
+  .stat-card{padding:14px}
+  .table-wrap{border:0;background:transparent;overflow-x:visible}
+  .attendee-table thead{display:none}
+  .attendee-table,.attendee-table tbody,.attendee-table tr,.attendee-table td{display:block;width:100%}
+  .attendee-table tr{margin-bottom:12px;border:1px solid var(--color-border);border-top:3px solid var(--color-red);background:var(--color-white)!important}
+  .attendee-table tr.table-message-row{border-top:1px solid var(--color-border)}
+  .attendee-table td{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:9px 14px;border-right:0;border-bottom:1px solid #EFEFEC;text-align:right}
+  .attendee-table td.table-message-cell{display:block;text-align:center!important;padding:30px 16px!important}
+  .attendee-table td.table-message-cell::before{content:none}
+  .attendee-table td:last-child{border-bottom:0}
+  .attendee-table td::before{content:attr(data-label);font-family:var(--font-heading);font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--color-text-muted);text-align:left;flex-shrink:0}
+  .col-index{width:100%}
+  .footer-inner{flex-direction:column;align-items:flex-start}
+}
+@page{size:A4 portrait;margin:12mm}
+@media print{
+  body{background:#FFFFFF!important;color:#000000!important;font-size:10pt;line-height:1.35}
+  .no-print,.header-top-rule,.site-header,.page-intro,.toolbar,.results-bar,.site-footer{display:none!important}
+  main{padding:0!important}
+  .container{max-width:100%!important;padding:0!important}
+  .print-only-header{display:flex!important;align-items:center;justify-content:space-between;gap:16px;padding-bottom:10px;margin-bottom:14px;border-bottom:2px solid #D71920}
+  .print-brand{display:flex;align-items:center;gap:12px}
+  .print-logo{height:46px;width:auto;object-fit:contain}
+  .print-logo[hidden]{display:none!important}
+  .print-org{margin:0;font-family:var(--font-heading);font-size:13pt;font-weight:800;text-transform:uppercase;color:#171717}
+  .print-sub{margin:2px 0 0;font-size:8.5pt;color:#444444}
+  .print-meta{text-align:right;font-size:8.5pt;color:#333333}
+  .print-meta p{margin:2px 0}
+  .stats-grid{grid-template-columns:repeat(4,1fr)!important;margin-bottom:14px!important;border:1px solid #171717!important}
+  .stat-card{padding:8px 10px!important;border-right:1px solid #CCCCCC!important;border-bottom:0!important;background:#FFFFFF!important;color:#000000!important}
+  .stat-card-primary .stat-label,.stat-card-primary .stat-sub{color:#333333!important}
+  .stat-label{font-size:7pt!important;margin-bottom:4px!important}
+  .stat-value{font-size:18pt!important}
+  .stat-sub{display:none!important}
+  .table-wrap{border:0!important;overflow:visible!important}
+  .attendee-table{display:table!important;width:100%!important;font-size:8.5pt!important;border:1px solid #171717!important}
+  .attendee-table thead{display:table-header-group!important;background:#F0F0F0!important;color:#000000!important}
+  .attendee-table tbody{display:table-row-group!important}
+  .attendee-table tr{display:table-row!important;margin:0!important;border:0!important;break-inside:avoid;page-break-inside:avoid}
+  .attendee-table th,.attendee-table td{display:table-cell!important;width:auto!important;padding:6px 7px!important;border:1px solid #888888!important;color:#000000!important;text-align:left!important}
+  .attendee-table td.table-message-cell{text-align:center!important}
+  .attendee-table td::before{content:none!important}
+  .col-index{width:30px!important;text-align:center!important}
+  .blood-badge{background:none!important;border:0!important;padding:0!important;color:#000000!important;min-width:0!important}
+  .phone-link{text-decoration:none!important;color:#000000!important}
+}
+</style>
+</head>
+<body>
+<div class="header-top-rule" aria-hidden="true"></div>
+
+<header class="site-header no-print">
+  <div class="container header-inner">
+    <a href="index.html" class="brand" aria-label="Return to main Blood Donation Camp page">
+      <img src="logo.png" alt="Al-Farhan Medical Foundation Logo" class="brand-logo" data-logo-img>
+      <span class="brand-name">AL-FARHAN<span class="brand-sub">ATTENDEE LIST &amp; REPORT</span></span>
+    </a>
+    <div class="header-actions">
+      <a href="index.html" class="btn btn-subtle">&larr; Main Website</a>
+      <button type="button" class="btn btn-outline" id="btn-refresh">Refresh</button>
+      <button type="button" class="btn btn-outline" id="btn-csv" disabled>Download CSV</button>
+      <button type="button" class="btn btn-primary" id="btn-print">Print List</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <section class="print-only-header" aria-hidden="true">
+      <div class="print-brand">
+        <img src="logo.png" alt="" class="print-logo" data-logo-img>
+        <div>
+          <p class="print-org">Al-Farhan Medical Foundation</p>
+          <p class="print-sub">Blood Donation Camp 2026 &bull; Sunday, 20 December 2026 &bull; 10:00 AM – 10:00 PM &bull; Contact: 9823277860</p>
+        </div>
+      </div>
+      <div class="print-meta">
+        <p><strong>Printed:</strong> <span id="print-timestamp">—</span></p>
+        <p><strong>Showing:</strong> <span id="print-filter-summary">All Entries (0)</span></p>
+      </div>
+    </section>
+
+    <div class="page-intro no-print">
+      <div>
+        <p class="page-eyebrow">BLOOD DONATION CAMP 2026 &bull; 20 DECEMBER 2026</p>
+        <h1 class="page-title">People Coming to the Camp</h1>
+        <p class="page-meta">Live attendance count and printable list for registered participants.</p>
+      </div>
+      <div class="sync-box">
+        <span id="last-updated">Updating...</span>
+        <label class="auto-refresh-label"><input type="checkbox" id="toggle-auto-refresh" checked> Auto-refresh (30s)</label>
+      </div>
+    </div>
+
+    <section class="stats-grid" aria-label="Attendee summary counts">
+      <div class="stat-card stat-card-primary"><p class="stat-label">Total People Coming</p><p class="stat-value" id="stat-total">0</p><p class="stat-sub">All recorded entries</p></div>
+      <div class="stat-card"><p class="stat-label">Younus Colony</p><p class="stat-value" id="stat-loc1">0</p><p class="stat-sub">Location 1</p></div>
+      <div class="stat-card"><p class="stat-label">Education Expo</p><p class="stat-value" id="stat-loc2">0</p><p class="stat-sub">Location 2</p></div>
+      <div class="stat-card"><p class="stat-label">Other / Unspecified</p><p class="stat-value" id="stat-other">0</p><p class="stat-sub">No venue matched</p></div>
+    </section>
+
+    <section class="toolbar no-print" aria-label="Filter attendee list">
+      <div class="field-group toolbar-search">
+        <label class="field-label" for="search-input">Search</label>
+        <input type="search" id="search-input" class="field-control" placeholder="Search by name, phone number, blood group, or venue...">
+      </div>
+      <div class="field-group">
+        <label class="field-label" for="filter-location">Location</label>
+        <select id="filter-location" class="field-control">
+          <option value="all">All Locations</option>
+          <option value="younus">Younus Colony</option>
+          <option value="expo">Education Expo</option>
+          <option value="other">Other / Unspecified</option>
+        </select>
+      </div>
+      <div class="field-group">
+        <label class="field-label" for="filter-blood">Blood Group</label>
+        <select id="filter-blood" class="field-control">
+          <option value="all">All Blood Groups</option>
+          <option value="A+">A+</option>
+          <option value="A-">A-</option>
+          <option value="B+">B+</option>
+          <option value="B-">B-</option>
+          <option value="AB+">AB+</option>
+          <option value="AB-">AB-</option>
+          <option value="O+">O+</option>
+          <option value="O-">O-</option>
+        </select>
+      </div>
+      <div class="toolbar-actions"><button type="button" class="btn btn-subtle" id="btn-clear-filters">Clear</button></div>
+    </section>
+
+    <div class="results-bar no-print">
+      <span id="results-count">Showing <strong>0</strong> of <strong>0</strong> entries</span>
+      <span>Live Attendee List</span>
+    </div>
+
+    <div class="table-wrap" id="table-wrap">
+      <table class="attendee-table">
+        <thead>
+          <tr><th class="col-index">#</th><th>Name</th><th>Phone</th><th>Blood Group</th><th>Location</th><th>Age</th><th>Details / Time</th></tr>
+        </thead>
+        <tbody id="attendee-tbody">
+          <tr class="table-message-row">
+            <td colspan="7" class="table-message-cell">
+              <strong class="table-message-title">Loading Attendees...</strong>
+              <p class="table-message-text">Please wait a moment while registered entries load.</p>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer no-print">
+  <div class="container footer-inner">
+    <p>&copy; 2026 Al-Farhan Medical Foundation &bull; Blood Donation Camp 2026</p>
+    <p class="footer-credit">Developed by <span>Ayaan Patel</span></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  const DATA_URL = "https://al-farhan-medical-foundation-default-rtdb.firebaseio.com";
+  const PRIMARY_PATH = "registrations";
+  const AUTO_REFRESH_MS = 30000;
+  const FETCH_TIMEOUT_MS = 10000;
+
+  const FALLBACK_NODES = [
+    "registrations", "donors", "attendees", "participants", "entries",
+    "rsvp", "rsvps", "submissions", "users", "people",
+    "camp", "bloodcamp", "blood_camp", "forms", "responses", "data"
+  ];
+  const FALLBACK_NODE_SET = new Set(FALLBACK_NODES);
+  const IGNORED_META_NODES = new Set(["config", "meta", "metadata", "settings", "stats", "counters", "counter", "summary"]);
+
+  const PRIMARY_PERSON_KEYS = new Set([
+    "name", "fullname", "full_name", "donorname", "donor_name", "donor",
+    "participantname", "participant_name", "participant", "attendee", "attendeename", "attendee_name",
+    "applicant", "applicantname", "applicant_name", "firstname", "first_name", "fname",
+    "patient", "patientname", "patient_name", "username", "user_name",
+    "phone", "mobile", "mob", "contact", "contactno", "contact_no", "contactnumber", "contact_number",
+    "phonenumber", "phone_number", "mobilenumber", "mobile_number", "mobileno", "mobile_no",
+    "phoneno", "phone_no", "whatsapp", "whatsappno", "whatsapp_no", "tel", "cell", "ph"
+  ]);
+
+  const PERSON_KEYS = new Set([
+    ...PRIMARY_PERSON_KEYS,
+    "bloodgroup", "blood_group", "bloodtype", "blood_type", "bloodgrp", "blood_grp", "blood", "bg",
+    "location", "venue", "camplocation", "camp_location", "site", "place", "branch", "center", "centre", "area", "city",
+    "age", "donorage", "donor_age", "email"
+  ]);
+
+  const INVALID_BLOOD_VALUES = new Set(["", "NOTSPECIFIED", "UNKNOWN", "N/A", "NA", "NONE", "-"]);
+
+  const byId = (id) => document.getElementById(id);
+
+  const statTotal = byId("stat-total");
+  const statLoc1 = byId("stat-loc1");
+  const statLoc2 = byId("stat-loc2");
+  const statOther = byId("stat-other");
+  const lastUpdatedEl = byId("last-updated");
+  const resultsCountEl = byId("results-count");
+  const tbody = byId("attendee-tbody");
+  const searchInput = byId("search-input");
+  const filterLocation = byId("filter-location");
+  const filterBlood = byId("filter-blood");
+  const btnClearFilters = byId("btn-clear-filters");
+  const btnRefresh = byId("btn-refresh");
+  const btnCsv = byId("btn-csv");
+  const btnPrint = byId("btn-print");
+  const toggleAutoRefresh = byId("toggle-auto-refresh");
+  const printTimestampEl = byId("print-timestamp");
+  const printFilterSummaryEl = byId("print-filter-summary");
+
+  let allRecords = [];
+  let filteredRecords = [];
+  let autoRefreshTimer = null;
+  let activeController = null;
+  let requestSeq = 0;
+  let emptyState = {
+    title: "Loading Attendees...",
+    message: "Please wait a moment while registered entries load."
+  };
+
+  document.querySelectorAll("img[data-logo-img]").forEach((img) => {
+    img.addEventListener("error", () => { img.hidden = true; });
+    if (img.complete && img.naturalWidth === 0) img.hidden = true;
+  });
+
+  const buildEndpoint = (path) => {
+    const clean = String(path || "").trim().replace(/^\/+|\/+$/g, "");
+    return clean ? `${DATA_URL}/${clean}.json` : `${DATA_URL}/.json`;
+  };
+
+  const isPlainObject = (v) => v !== null && typeof v === "object" && !Array.isArray(v);
+  const isScalar = (v) => v === null || ["string", "number", "boolean"].includes(typeof v);
+
+  const isPersonRecord = (obj) => {
+    if (!isPlainObject(obj)) return false;
+    const keys = Object.keys(obj);
+    if (!keys.length) return false;
+    const hasNonEmptyScalar = keys.some((k) => isScalar(obj[k]) && obj[k] !== null && String(obj[k]).trim() !== "");
+    if (!hasNonEmptyScalar) return false;
+    if (keys.some((k) => PRIMARY_PERSON_KEYS.has(k.toLowerCase()))) return true;
+    return keys.filter((k) => PERSON_KEYS.has(k.toLowerCase())).length >= 2;
+  };
+
+  const findValue = (obj, candidates) => {
+    const lowerMap = {};
+    Object.keys(obj).forEach((k) => { lowerMap[k.toLowerCase()] = k; });
+    for (const c of candidates) {
+      const k = lowerMap[c.toLowerCase()];
+      if (k !== undefined && isScalar(obj[k])) {
+        const str = String(obj[k] ?? "").trim();
+        if (str !== "") return { key: k, value: str };
+      }
+    }
+    return null;
+  };
+
+  const classifyLocation = (raw) => {
+    const t = String(raw || "").toLowerCase();
+    if (t.includes("younus") || t.includes("kat kat") || t.includes("motiwala") || t === "location 1" || t === "loc1" || t === "1") return "younus";
+    if (t.includes("education") || t.includes("expo") || t.includes("amm khass") || t.includes("jama masjid") || t === "location 2" || t === "loc2" || t === "2") return "expo";
+    return "other";
+  };
+
+  const formatTimestamp = (raw) => {
+    if (!raw) return "";
+    const num = Number(raw);
+    let d = null;
+    if (Number.isFinite(num) && num > 1000000000) d = new Date(num < 100000000000 ? num * 1000 : num);
+    else {
+      const p = new Date(raw);
+      if (!Number.isNaN(p.getTime())) d = p;
+    }
+    if (!d || Number.isNaN(d.getTime())) return String(raw);
+    return d.toLocaleString(undefined, { day: "2-digit", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" });
+  };
+
+  const normalizeRecord = (id, raw, fallbackGroup) => {
+    const used = new Set();
+    const first = findValue(raw, ["firstName", "first_name", "fname"]);
+    const last = findValue(raw, ["lastName", "last_name", "lname"]);
+    const nameMatch = findValue(raw, [
+      "fullName", "full_name", "name", "donorName", "donor_name", "donor",
+      "participantName", "participant_name", "participant", "attendeeName", "attendee_name", "attendee",
+      "applicantName", "applicant_name", "applicant", "patientName", "patient_name", "userName", "user_name"
+    ]);
+    let name = "Unnamed Entry";
+    if (nameMatch) {
+      name = nameMatch.value;
+      used.add(nameMatch.key);
+    } else if (first || last) {
+      name = [first?.value, last?.value].filter(Boolean).join(" ");
+      if (first) used.add(first.key);
+      if (last) used.add(last.key);
+    }
+
+    const phoneMatch = findValue(raw, [
+      "phone", "mobile", "mob", "contact", "contactNo", "contact_no", "contactNumber", "contact_number",
+      "phoneNumber", "phone_number", "mobileNumber", "mobile_number", "mobileNo", "mobile_no",
+      "phoneNo", "phone_no", "whatsapp", "whatsappNo", "whatsapp_no", "tel", "cell", "ph", "number"
+    ]);
+    const bloodMatch = findValue(raw, ["bloodGroup", "blood_group", "bloodType", "blood_type", "bloodGrp", "blood_grp", "blood", "bg", "group"]);
+    const locMatch = findValue(raw, ["location", "venue", "campLocation", "camp_location", "site", "place", "branch", "center", "centre", "area", "city"]);
+    const ageMatch = findValue(raw, ["age", "donorAge", "donor_age"]);
+    const timeMatch = findValue(raw, ["timestamp", "createdAt", "created_at", "created", "submittedAt", "submitted_at", "submitted", "registeredAt", "registered_at", "date", "time", "updatedAt", "updated_at"]);
+    [phoneMatch, bloodMatch, locMatch, ageMatch, timeMatch].forEach((m) => { if (m) used.add(m.key); });
+
+    let location = locMatch ? locMatch.value : "";
+    if (!location && fallbackGroup && !FALLBACK_NODE_SET.has(fallbackGroup.toLowerCase())) location = fallbackGroup;
+
+    const rawBlood = bloodMatch ? bloodMatch.value.toUpperCase().replace(/\s+/g, "") : "";
+    const bloodGroup = INVALID_BLOOD_VALUES.has(rawBlood) ? "" : rawBlood;
+
+    const extras = [];
+    Object.keys(raw).forEach((k) => {
+      if (used.has(k) || !isScalar(raw[k]) || raw[k] === null) return;
+      const s = String(raw[k]).trim();
+      if (s) extras.push(`${k}: ${s}`);
+    });
+    const details = [timeMatch ? formatTimestamp(timeMatch.value) : "", ...extras].filter(Boolean).join(" • ");
+
+    return {
+      id,
+      name,
+      phone: phoneMatch ? phoneMatch.value : "",
+      bloodGroup,
+      location: location || "Unspecified",
+      locationKey: classifyLocation(location),
+      age: ageMatch ? ageMatch.value : "",
+      details,
+      searchable: [name, phoneMatch?.value, bloodGroup, location, ageMatch?.value, details].filter(Boolean).join(" ").toLowerCase()
+    };
+  };
+
+  const extractRecords = (data, basePath) => {
+    const cleanBase = String(basePath || "").trim().replace(/^\/+|\/+$/g, "");
+    const initialParts = cleanBase ? cleanBase.split("/") : [];
+    const records = [];
+
+    const visit = (node, pathParts, depth) => {
+      if (node === null || node === undefined || depth > 5) return;
+      if (Array.isArray(node)) {
+        const lastKey = pathParts[pathParts.length - 1] || "";
+        node.forEach((item, i) => {
+          if (isPlainObject(item)) {
+            if (isPersonRecord(item)) {
+              const id = `/${pathParts.join("/")}::${i}`;
+              records.push(normalizeRecord(id, item, lastKey));
+            } else {
+              visit(item, [...pathParts, String(i)], depth + 1);
+            }
+          }
+        });
+        return;
+      }
+      if (!isPlainObject(node)) return;
+      if (isPersonRecord(node)) {
+        const parentKey = pathParts.length >= 2 ? pathParts[pathParts.length - 2] : "";
+        const id = `/${pathParts.join("/")}`;
+        records.push(normalizeRecord(id || "entry-1", node, parentKey));
+        return;
+      }
+      Object.keys(node).forEach((k) => {
+        if (depth === 0 && IGNORED_META_NODES.has(k.toLowerCase())) return;
+        const val = node[k];
+        if (isPlainObject(val) || Array.isArray(val)) visit(val, [...pathParts, k], depth + 1);
+      });
+    };
+
+    visit(data, initialParts, 0);
+
+    if (records.length === 0) {
+      const collectScalarObj = (obj, pathParts) => {
+        const keys = Object.keys(obj);
+        if (!keys.length || !keys.every((k) => isScalar(obj[k]))) return false;
+        const hasText = keys.some((k) => typeof obj[k] === "string" && obj[k].trim() !== "");
+        if (!hasText) return false;
+        const parentKey = pathParts.length >= 2 ? pathParts[pathParts.length - 2] : "";
+        records.push(normalizeRecord(`/${pathParts.join("/")}` || "entry-1", obj, parentKey));
+        return true;
+      };
+      const fallbackVisit = (node, pathParts, depth) => {
+        if (node === null || node === undefined || depth > 4) return;
+        if (Array.isArray(node)) {
+          node.forEach((item, i) => {
+            if (isPlainObject(item) && !collectScalarObj(item, [...pathParts, String(i)])) {
+              fallbackVisit(item, [...pathParts, String(i)], depth + 1);
+            }
+          });
+          return;
+        }
+        if (!isPlainObject(node)) return;
+        if (collectScalarObj(node, pathParts)) return;
+        Object.keys(node).forEach((k) => {
+          if (IGNORED_META_NODES.has(k.toLowerCase())) return;
+          const val = node[k];
+          if (isPlainObject(val) || Array.isArray(val)) fallbackVisit(val, [...pathParts, k], depth + 1);
+        });
+      };
+      fallbackVisit(data, initialParts, 0);
+    }
+
+    return records;
+  };
+
+  const setMessageRow = (title, message) => {
+    tbody.textContent = "";
+    const tr = document.createElement("tr");
+    tr.className = "table-message-row";
+    const td = document.createElement("td");
+    td.colSpan = 7;
+    td.className = "table-message-cell";
+    const heading = document.createElement("strong");
+    heading.className = "table-message-title";
+    heading.textContent = title;
+    const desc = document.createElement("p");
+    desc.className = "table-message-text";
+    desc.textContent = message;
+    td.append(heading, desc);
+    tr.appendChild(td);
+    tbody.appendChild(tr);
+  };
+
+  const updateSummaryCounts = (recs) => {
+    let l1 = 0, l2 = 0, other = 0;
+    recs.forEach((r) => {
+      if (r.locationKey === "younus") l1++;
+      else if (r.locationKey === "expo") l2++;
+      else other++;
+    });
+    statTotal.textContent = String(recs.length);
+    statLoc1.textContent = String(l1);
+    statLoc2.textContent = String(l2);
+    statOther.textContent = String(other);
+  };
+
+  const updatePrintMeta = () => {
+    printTimestampEl.textContent = new Date().toLocaleString(undefined, { day: "2-digit", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" });
+    const parts = [];
+    if (filterLocation.value !== "all") parts.push(`Location: ${filterLocation.options[filterLocation.selectedIndex].text}`);
+    if (filterBlood.value !== "all") parts.push(`Blood Group: ${filterBlood.value}`);
+    const q = searchInput.value.trim();
+    if (q) parts.push(`Search: "${q}"`);
+    printFilterSummaryEl.textContent = `${parts.length ? parts.join(", ") : "All Entries"} (${filteredRecords.length})`;
+  };
+
+  const mkTd = (label, cls) => {
+    const td = document.createElement("td");
+    td.setAttribute("data-label", label);
+    if (cls) td.className = cls;
+    return td;
+  };
+
+  const renderTable = () => {
+    const q = searchInput.value.trim().toLowerCase();
+    const locF = filterLocation.value;
+    const bloodF = filterBlood.value;
+    filteredRecords = allRecords.filter((r) =>
+      (locF === "all" || r.locationKey === locF) &&
+      (bloodF === "all" || r.bloodGroup === bloodF) &&
+      (!q || r.searchable.includes(q))
+    );
+
+    resultsCountEl.textContent = "";
+    const sShown = document.createElement("strong");
+    sShown.textContent = String(filteredRecords.length);
+    const sAll = document.createElement("strong");
+    sAll.textContent = String(allRecords.length);
+    resultsCountEl.append(document.createTextNode("Showing "), sShown, document.createTextNode(" of "), sAll, document.createTextNode(" entries"));
+    btnCsv.disabled = filteredRecords.length === 0;
+
+    if (allRecords.length === 0) {
+      setMessageRow(emptyState.title, emptyState.message);
+      updatePrintMeta();
+      return;
+    }
+    if (filteredRecords.length === 0) {
+      setMessageRow("No Matching Entries", "No records match your current search or filter settings. Click Clear to view all entries.");
+      updatePrintMeta();
+      return;
+    }
+
+    tbody.textContent = "";
+    filteredRecords.forEach((rec, i) => {
+      const tr = document.createElement("tr");
+      const tdNum = mkTd("#", "col-index");
+      tdNum.textContent = String(i + 1);
+      const tdName = mkTd("Name");
+      const ns = document.createElement("strong");
+      ns.textContent = rec.name;
+      tdName.appendChild(ns);
+      const tdPhone = mkTd("Phone");
+      if (rec.phone) {
+        const digits = rec.phone.replace(/[^\d+]/g, "");
+        if (digits) {
+          const a = document.createElement("a");
+          a.className = "phone-link";
+          a.href = `tel:${digits}`;
+          a.textContent = rec.phone;
+          tdPhone.appendChild(a);
+        } else {
+          tdPhone.textContent = rec.phone;
+        }
+      } else {
+        tdPhone.textContent = "—";
+      }
+      const tdBlood = mkTd("Blood Group");
+      if (rec.bloodGroup) {
+        const b = document.createElement("span");
+        b.className = "blood-badge";
+        b.textContent = rec.bloodGroup;
+        tdBlood.appendChild(b);
+      } else {
+        tdBlood.textContent = "—";
+      }
+      const tdLoc = mkTd("Location");
+      tdLoc.textContent = rec.location || "—";
+      const tdAge = mkTd("Age");
+      tdAge.textContent = rec.age || "—";
+      const tdDetails = mkTd("Details / Time");
+      tdDetails.textContent = rec.details || "—";
+      tr.append(tdNum, tdName, tdPhone, tdBlood, tdLoc, tdAge, tdDetails);
+      tbody.appendChild(tr);
+    });
+    updatePrintMeta();
+  };
+
+  const fetchJson = async (url, signal) => {
+    const controller = new AbortController();
+    const timer = window.setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
+    const onParentAbort = () => controller.abort();
+    if (signal) {
+      if (signal.aborted) {
+        window.clearTimeout(timer);
+        return { ok: false, aborted: true };
+      }
+      signal.addEventListener("abort", onParentAbort, { once: true });
+    }
+    try {
+      const response = await fetch(url, { cache: "no-store", signal: controller.signal });
+      if (!response.ok) return { ok: false };
+      const data = await response.json();
+      return { ok: true, data };
+    } catch (_) {
+      if (signal && signal.aborted) return { ok: false, aborted: true };
+      return { ok: false };
+    } finally {
+      window.clearTimeout(timer);
+      if (signal) signal.removeEventListener("abort", onParentAbort);
+    }
+  };
+
+  const loadData = async (signal) => {
+    let sawValidEmpty = false;
+
+    const first = await fetchJson(buildEndpoint(PRIMARY_PATH), signal);
+    if (first.aborted) return { aborted: true };
+    if (first.ok) {
+      if (first.data === null) sawValidEmpty = true;
+      else {
+        const recs = extractRecords(first.data, PRIMARY_PATH);
+        if (recs.length > 0) return { ok: true, records: recs };
+      }
+    }
+
+    const root = await fetchJson(buildEndpoint(""), signal);
+    if (root.aborted) return { aborted: true };
+    if (root.ok) {
+      if (root.data === null) sawValidEmpty = true;
+      else {
+        const recs = extractRecords(root.data, "");
+        if (recs.length > 0) return { ok: true, records: recs };
+      }
+    }
+
+    const candidates = FALLBACK_NODES.filter((n) => n !== PRIMARY_PATH);
+    const results = await Promise.all(candidates.map(async (node) => ({
+      node,
+      res: await fetchJson(buildEndpoint(node), signal)
+    })));
+    if (signal.aborted) return { aborted: true };
+
+    const merged = [];
+    const seen = new Set();
+    results.forEach(({ node, res }) => {
+      if (!res.ok) return;
+      if (res.data === null) {
+        sawValidEmpty = true;
+        return;
+      }
+      extractRecords(res.data, node).forEach((rec) => {
+        if (!seen.has(rec.id)) {
+          seen.add(rec.id);
+          merged.push(rec);
+        }
+      });
+    });
+
+    if (merged.length > 0) return { ok: true, records: merged };
+    return { ok: sawValidEmpty, records: [] };
+  };
+
+  const fetchAttendees = async () => {
+    if (activeController) activeController.abort();
+    activeController = new AbortController();
+    const mySeq = ++requestSeq;
+    const signal = activeController.signal;
+
+    btnRefresh.disabled = true;
+    btnRefresh.textContent = "Loading...";
+
+    try {
+      const result = await loadData(signal);
+      if (result.aborted || mySeq !== requestSeq) return;
+
+      const timeLabel = new Date().toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+      if (result.ok) {
+        allRecords = result.records;
+        updateSummaryCounts(allRecords);
+        lastUpdatedEl.textContent = `Updated ${timeLabel}`;
+        if (allRecords.length === 0) {
+          emptyState = {
+            title: "No Entries Yet",
+            message: "Registered attendees will appear here automatically once entries are added."
+          };
+        }
+        renderTable();
+      } else {
+        lastUpdatedEl.textContent = `Checked ${timeLabel}`;
+        if (allRecords.length === 0) {
+          emptyState = {
+            title: "No Entries Available",
+            message: "Entries could not be loaded right now. Please click Refresh to try again."
+          };
+          renderTable();
+        }
+      }
+    } finally {
+      if (mySeq === requestSeq) {
+        btnRefresh.disabled = false;
+        btnRefresh.textContent = "Refresh";
+      }
+    }
+  };
+
+  const escapeCsvCell = (v) => {
+    let s = String(v ?? "").replace(/\r?\n/g, " ");
+    if (/^[=+\-@\t\r]/.test(s)) s = "'" + s;
+    return `"${s.replace(/"/g, '""')}"`;
+  };
+
+  const downloadCsv = () => {
+    if (!filteredRecords.length) return;
+    const headers = ["#", "Name", "Phone", "Blood Group", "Location", "Age", "Details / Time"];
+    const rows = filteredRecords.map((r, i) => [i + 1, r.name, r.phone, r.bloodGroup, r.location, r.age, r.details]);
+    const csv = [headers, ...rows].map((row) => row.map(escapeCsvCell).join(",")).join("\r\n");
+    const url = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8;" }));
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "al-farhan-blood-camp-attendees-2026.csv";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  };
+
+  const stopAutoRefresh = () => {
+    if (autoRefreshTimer !== null) {
+      clearInterval(autoRefreshTimer);
+      autoRefreshTimer = null;
+    }
+  };
+  const startAutoRefresh = () => {
+    stopAutoRefresh();
+    if (toggleAutoRefresh.checked) {
+      autoRefreshTimer = window.setInterval(fetchAttendees, AUTO_REFRESH_MS);
+    }
+  };
+
+  btnRefresh.addEventListener("click", () => {
+    fetchAttendees();
+    startAutoRefresh();
+  });
+  btnCsv.addEventListener("click", downloadCsv);
+  btnPrint.addEventListener("click", () => { updatePrintMeta(); window.print(); });
+  window.addEventListener("beforeprint", updatePrintMeta);
+  searchInput.addEventListener("input", renderTable);
+  filterLocation.addEventListener("change", renderTable);
+  filterBlood.addEventListener("change", renderTable);
+  btnClearFilters.addEventListener("click", () => {
+    searchInput.value = "";
+    filterLocation.value = "all";
+    filterBlood.value = "all";
+    renderTable();
+  });
+  toggleAutoRefresh.addEventListener("change", startAutoRefresh);
+
+  fetchAttendees();
+  startAutoRefresh();
+})();
+</script>
+</body>
+</html>
